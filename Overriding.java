@@ -1,24 +1,22 @@
 public class Overriding extends Person{
-    int add(int a, int b) {
+   public  int add(int a, int b) {
         return a + b;
     }
-
-    int add(int a, int b,int c) {
-        return a + b +c;
+    public void behaviour(){
+        System.out.println("overriding:");
     }
 
-//    double add(double a, double b) {
-//        return a + b;
-//    }
-
     public static void main(String[] args) {
-        Overriding  c = new Overriding();
+//        Overriding  c = new Overriding();
+//        System.out.println(c.add(2, 3));//
+//        c.nature();
+//       c.behaviour();
+//        Person p=new Person();//method is called according to Object(class)
+//        p.nature();
+//        p.behaviour();
+        Person p1=new Overriding();
+        p1.behaviour();
+        p1.nature();
 
-        System.out.println(c.add(2, 3));        // calls add(int,int)
-        System.out.println(c.add(2, 3, 4));     // calls add(int,int,int)
-        //System.out.println(c.add(2.5, 3.5));
-        // calls add(double,double)
-        Person p=new Person();
-        p.nature();
     }
 }
